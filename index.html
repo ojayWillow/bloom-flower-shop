@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloom — Flower Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🌸 Bloom</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="blob"></div>
+    <div class="hero-content">
+      <p class="hero-sub">Fresh · Artisan · Local</p>
+      <h1>Every Petal<br/><em>Tells a Story</em></h1>
+      <p class="hero-desc">Hand-crafted bouquets made with love, delivered to your door.</p>
+      <a href="#shop" class="btn-primary">Shop Now</a>
+    </div>
+    <div class="hero-flower">🌷</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>🌸 Same-Day Delivery</span>
+      <span>🌿 Sustainably Sourced</span>
+      <span>💐 Custom Arrangements</span>
+      <span>🎁 Gift Wrapping</span>
+      <span>🌼 Seasonal Specials</span>
+      <span>🌸 Same-Day Delivery</span>
+      <span>🌿 Sustainably Sourced</span>
+      <span>💐 Custom Arrangements</span>
+      <span>🎁 Gift Wrapping</span>
+      <span>🌼 Seasonal Specials</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <h2>Our Story</h2>
+      <p>Bloom was born out of a deep love for nature and the art of gifting. We believe every flower carries an emotion — and we're here to help you express yours.</p>
+      <p>All our bouquets are hand-tied by local florists using sustainably sourced blooms, delivered fresh within hours.</p>
+    </div>
+    <div class="about-img">🌺</div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <h2>Our Collection</h2>
+    <div class="shop-grid">
+      <div class="card" data-aos>
+        <div class="card-img">🌹</div>
+        <h3>Classic Roses</h3>
+        <p>Timeless red roses for that special someone.</p>
+        <span class="price">€24.99</span>
+        <button class="btn-cart" onclick="addToCart('Classic Roses')">Add to Cart</button>
+      </div>
+      <div class="card" data-aos>
+        <div class="card-img">🌻</div>
+        <h3>Sunflower Burst</h3>
+        <p>Bright and cheerful — perfect for any occasion.</p>
+        <span class="price">€19.99</span>
+        <button class="btn-cart" onclick="addToCart('Sunflower Burst')">Add to Cart</button>
+      </div>
+      <div class="card" data-aos>
+        <div class="card-img">💐</div>
+        <h3>Spring Medley</h3>
+        <p>A colourful mix of seasonal spring blooms.</p>
+        <span class="price">€29.99</span>
+        <button class="btn-cart" onclick="addToCart('Spring Medley')">Add to Cart</button>
+      </div>
+      <div class="card" data-aos>
+        <div class="card-img">🌷</div>
+        <h3>Pastel Tulips</h3>
+        <p>Soft, elegant tulips in blush and cream tones.</p>
+        <span class="price">€22.99</span>
+        <button class="btn-cart" onclick="addToCart('Pastel Tulips')">Add to Cart</button>
+      </div>
+      <div class="card" data-aos>
+        <div class="card-img">🌸</div>
+        <h3>Cherry Blossom</h3>
+        <p>Delicate and dreamy — a true showstopper.</p>
+        <span class="price">€34.99</span>
+        <button class="btn-cart" onclick="addToCart('Cherry Blossom')">Add to Cart</button>
+      </div>
+      <div class="card" data-aos>
+        <div class="card-img">🌿</div>
+        <h3>Greenery Bundle</h3>
+        <p>Minimalist foliage arrangement for modern spaces.</p>
+        <span class="price">€17.99</span>
+        <button class="btn-cart" onclick="addToCart('Greenery Bundle')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <h2>Behind the Blooms</h2>
+    <div class="masonry">
+      <div class="masonry-item tall">🌹</div>
+      <div class="masonry-item">🌸</div>
+      <div class="masonry-item">💐</div>
+      <div class="masonry-item tall">🌷</div>
+      <div class="masonry-item">🌻</div>
+      <div class="masonry-item">🌺</div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <h2>What People Say</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p>"Absolutely stunning bouquet. Arrived fresh and beautifully wrapped. Will order again!"</p>
+        <span>— Sofia L.</span>
+      </div>
+      <div class="testi-card">
+        <p>"Best flowers I've ever gifted. My mum cried happy tears. Thank you Bloom!"</p>
+        <span>— Marcus T.</span>
+      </div>
+      <div class="testi-card">
+        <p>"Same-day delivery worked perfectly. The arrangement was even better than the photos."</p>
+        <span>— Anya R.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Get in Touch</h2>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <select>
+        <option value="">Select Occasion</option>
+        <option>Birthday</option>
+        <option>Wedding</option>
+        <option>Anniversary</option>
+        <option>Just Because</option>
+        <option>Corporate</option>
+      </select>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+    <div class="success-msg" id="successMsg">🌸 Thank you! We'll be in touch soon.</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>🌸 Bloom Flower Shop — Made with love. Every petal tells a story.</p>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
